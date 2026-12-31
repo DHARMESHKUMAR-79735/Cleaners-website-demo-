@@ -1,0 +1,6 @@
+{
+  "name": "SparklePure Cleaning",
+  "description": "Trusted residential and commercial cleaning services with interactive before-and-after results and instant online quote booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
